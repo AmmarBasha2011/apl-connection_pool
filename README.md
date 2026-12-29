@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة connection_pool للغة APL
 
 مكتبة connection_pool للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `connection_pool`.
